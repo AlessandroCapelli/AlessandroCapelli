@@ -4,7 +4,7 @@ Personal website of Alessandro Capelli.
 
 **Live site:** <https://alessandrocapelli.com>
 
-## Find me
+## Contact
 
 - **CV (English):** <https://cv.alessandrocapelli.com/en.html>
 - **CV (Italiano):** <https://cv.alessandrocapelli.com/it.html>
